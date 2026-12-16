@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#06101d">
+  <title>JARVIS AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header><div class="eyebrow">PERSONAL AI • ANDROID</div><h1>JARVIS <span>AI</span></h1><p id="status">Starting assistant…</p></header>
+  <section class="hero">
+    <button id="listen" class="orb" aria-label="Start voice recognition"><span>🎙</span></button>
+    <div id="listenHint">Tap to speak</div>
+  </section>
+  <section class="panel">
+    <label for="command">Ask JARVIS</label>
+    <div class="inputrow"><input id="command" placeholder="Say or type a command"><button id="run">Run</button></div>
+    <div class="chips">
+      <button data-cmd="What time is it?">Time</button><button data-cmd="Open YouTube">YouTube</button>
+      <button data-cmd="Open WhatsApp">WhatsApp</button><button data-cmd="Open Gmail">Gmail</button>
+    </div>
+  </section>
+  <section class="panel"><div class="label">RESPONSE</div><p id="answer" aria-live="polite">Hello! I’m JARVIS. How can I help?</p><p id="heard" class="muted"></p></section>
+  <section class="panel">
+    <div class="row"><div><div class="label">DEVICE PERMISSIONS</div><p class="muted">Grant access only when you use a feature.</p></div><span class="pill">User controlled</span></div>
+    <div id="permissionList" class="permissions"></div>
+  </section>
+  <section class="panel">
+    <div class="label">AI CONFIGURATION</div>
+    <label for="apiKey">Gemini API key</label><input id="apiKey" type="password" autocomplete="off" placeholder="Enter key on this device">
+    <label for="model">Model</label><input id="model" value="gemini-2.5-flash">
+    <button id="save" class="wide">Save settings</button>
+    <p class="muted tiny">Prototype storage is local to this app. A production release should use a secure backend; never commit API keys to GitHub.</p>
+  </section>
+  <section class="panel">
+    <div class="label">FEATURE ROADMAP</div>
+    <div class="roadmap">
+      <div><b>Ready in prototype</b><span>Voice input where supported, speech output, time, app links, Gemini chat.</span></div>
+      <div><b>Native modules to add</b><span>Contacts picker, call dialer, SMS composer, notification access, background voice service.</span></div>
+      <div><b>Official integrations</b><span>Gmail OAuth, WhatsApp share/deep links, social platform APIs.</span></div>
+    </div>
+  </section>
+  <footer>JARVIS AI • Future-ready starter • Sensitive actions require confirmation.</footer>
+</main>
+<script type="module" src="app.js"></script>
+</body></html>
